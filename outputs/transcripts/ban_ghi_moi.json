@@ -1,0 +1,16 @@
+{
+  "audio_input": "samples\\ban_ghi_moi.wav",
+  "partial_transcripts": [
+    "I",
+    "I WANT",
+    "I WANT A COFF",
+    "I WANT A COFFEE",
+    "I WANT A COFFEE PLE"
+  ],
+  "final_transcript": "I WANT A COFFEE PLEASE",
+  "latency_sec": 0.199806599999647,
+  "sample_rate": 16000,
+  "chunk_count": 12,
+  "reference_transcript": null,
+  "wer": null
+}

@@ -1,0 +1,57 @@
+2026-06-08 20:35:49,244 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-08 20:38:05,369 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-08 20:45:59,131 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-08 20:46:33,190 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-08 20:48:18,216 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-08 21:54:37,698 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-08 21:54:37,726 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_001.wav | text='What size do you want?'
+2026-06-08 21:54:39,882 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 2.156s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_001.wav
+2026-06-08 21:54:39,883 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_002.wav | text='Small,'
+2026-06-08 21:54:40,269 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.385s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_002.wav
+2026-06-08 21:54:40,270 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_003.wav | text='medium,'
+2026-06-08 21:54:40,662 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.393s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_003.wav
+2026-06-08 21:54:40,664 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_004.wav | text='or large?'
+2026-06-08 21:54:41,041 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.378s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_004.wav
+2026-06-08 21:54:41,042 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_005.wav | text='JSON:'
+2026-06-08 21:54:41,536 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.493s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_005.wav
+2026-06-08 21:54:41,537 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_006.wav | text='{"ai_reply":'
+2026-06-08 21:54:41,929 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.393s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_006.wav
+2026-06-08 21:54:41,931 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_007.wav | text='"What size do you want?'
+2026-06-08 21:54:42,332 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.401s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_007.wav
+2026-06-08 21:54:42,333 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_008.wav | text='Small,'
+2026-06-08 21:54:42,699 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.366s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_008.wav
+2026-06-08 21:54:42,700 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_009.wav | text='medium,'
+2026-06-08 21:54:43,187 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.487s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_009.wav
+2026-06-08 21:54:43,188 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_010.wav | text='or large?'
+2026-06-08 21:54:43,564 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.376s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_010.wav
+2026-06-08 21:54:43,565 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_011.wav | text='",'
+2026-06-08 21:54:43,899 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.334s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_011.wav
+2026-06-08 21:54:43,900 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_012.wav | text='"detected_entities":'
+2026-06-08 21:54:44,303 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.404s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_012.wav
+2026-06-08 21:54:44,304 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_013.wav | text='["coffee"],'
+2026-06-08 21:54:44,675 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.370s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_013.wav
+2026-06-08 21:54:44,676 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_014.wav | text='"should_continue":'
+2026-06-08 21:54:45,158 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.482s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_014.wav
+2026-06-08 21:54:45,158 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_015.wav | text='true,'
+2026-06-08 21:54:45,590 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.432s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_015.wav
+2026-06-08 21:54:45,591 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_016.wav | text='"feedback":'
+2026-06-08 21:54:46,037 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.446s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_016.wav
+2026-06-08 21:54:46,039 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_017.wav | text='"Good job ordering a coffee!'
+2026-06-08 21:54:46,539 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.500s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_017.wav
+2026-06-08 21:54:46,540 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_018.wav | text='Now ask about the size.'
+2026-06-08 21:54:47,104 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.564s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_018.wav
+2026-06-08 21:54:47,105 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_019.wav | text='",'
+2026-06-08 21:54:47,580 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.476s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_019.wav
+2026-06-08 21:54:47,582 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_020.wav | text='"next_step":'
+2026-06-08 21:54:47,985 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.404s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_020.wav
+2026-06-08 21:54:47,987 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_021.wav | text='"Ask the student about the size of the co'
+2026-06-08 21:54:48,487 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.499s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_021.wav
+2026-06-08 21:54:48,488 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_022.wav | text='ffee.'
+2026-06-08 21:54:48,872 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.384s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_022.wav
+2026-06-08 21:54:48,873 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_023.wav | text='"}'
+2026-06-08 21:54:49,207 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.335s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_023.wav
+2026-06-08 22:34:16,669 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-08 22:34:17,344 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_001.wav | text='Sure!'
+2026-06-08 22:34:17,747 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.403s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_001.wav
+2026-06-08 22:34:17,768 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_002.wav | text='Do you want your coffee hot or cold?'
+2026-06-08 22:34:18,183 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.415s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_002.wav

@@ -1,0 +1,18 @@
+{
+  "provider": "openai_compatible",
+  "model": "gpt-4.1-mini",
+  "transcript_input": "I WANT A COFFEE PLEASE",
+  "raw_output": "REPLY: Sure! Do you want your coffee hot or cold?\nJSON: {\"ai_reply\":\"Sure! Do you want your coffee hot or cold?\",\"detected_entities\":[\"coffee\"],\"should_continue\":true,\"feedback\":\"Good job ordering a coffee! Now let's choose hot or cold.\",\"next_step\":\"Ask about hot or cold coffee.\"}",
+  "structured_output": {
+    "ai_reply": "Sure! Do you want your coffee hot or cold?",
+    "detected_entities": [
+      "coffee"
+    ],
+    "should_continue": true,
+    "feedback": "Good job ordering a coffee! Now let's choose hot or cold.",
+    "next_step": "Ask about hot or cold coffee."
+  },
+  "first_token_sec": 2.6158437999984017,
+  "full_response_sec": 4.508531299999959,
+  "json_valid": true
+}
