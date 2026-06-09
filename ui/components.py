@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import base64
 import hashlib
+from datetime import datetime, timezone
 from pathlib import Path
 
 from src.schemas.outputs import PipelineResult
@@ -21,6 +22,15 @@ def persist_uploaded_audio(uploaded_audio) -> Path:  # type: ignore[no-untyped-d
     output_path = UPLOADS_DIR / f"{safe_name}_{digest}{suffix}"
     output_path.write_bytes(uploaded_audio.getvalue())
     return output_path
+
+
+def persist_live_raw_debug_audio(uploaded_audio, debug_audio_dir: Path) -> tuple[Path, str]:  # type: ignore[no-untyped-def]
+    debug_audio_dir.mkdir(parents=True, exist_ok=True)
+    timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%f")
+    suffix = Path(uploaded_audio.name).suffix or ".wav"
+    output_path = debug_audio_dir / f"live_raw_{timestamp}{suffix}"
+    output_path.write_bytes(uploaded_audio.getvalue())
+    return output_path, timestamp
 
 
 def artifact_paths(result: PipelineResult, settings) -> tuple[Path, Path]:  # type: ignore[no-untyped-def]
@@ -78,4 +88,3 @@ def mascot_data_uri() -> str:
     mascot_path = MASCOT_PATH if MASCOT_PATH.exists() else APP_DIR / "image.png"
     encoded = base64.b64encode(mascot_path.read_bytes()).decode("ascii")
     return f"data:image/png;base64,{encoded}"
-

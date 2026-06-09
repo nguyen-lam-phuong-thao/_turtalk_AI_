@@ -4,7 +4,12 @@ from pathlib import Path
 
 import streamlit as st
 
-from ui.components import mascot_data_uri, persist_uploaded_audio, status_card
+from ui.components import (
+    mascot_data_uri,
+    persist_live_raw_debug_audio,
+    persist_uploaded_audio,
+    status_card,
+)
 from ui.layout import render_debug_paths
 from ui.state import resolve_selected_audio, set_active_audio_source, sync_conversation_from_result
 
@@ -58,6 +63,7 @@ def render_practice_tab(  # type: ignore[no-untyped-def]
                     pipeline=pipeline,
                     settings=settings,
                     selected_audio=selected_audio,
+                    selected_source=selected_source,
                     scenario_id=scenario_id,
                     reference_transcript=reference_transcript,
                 )
@@ -115,10 +121,18 @@ def run_pipeline(  # type: ignore[no-untyped-def]
     pipeline,
     settings,
     selected_audio,
+    selected_source: str | None,
     scenario_id: str,
     reference_transcript: str,
 ) -> None:
     audio_path = persist_uploaded_audio(selected_audio)
+    raw_debug_path = None
+    debug_timestamp = None
+    if settings.debug_live_audio and selected_source == "record":
+        raw_debug_path, debug_timestamp = persist_live_raw_debug_audio(
+            selected_audio,
+            settings.paths.debug_audio_dir,
+        )
     status_box = st.empty()
     status_box.markdown(
         status_card(
@@ -138,6 +152,8 @@ def run_pipeline(  # type: ignore[no-untyped-def]
                 audio_path=audio_path,
                 scenario_id=scenario_id,
                 reference_transcript=reference_transcript or None,
+                debug_timestamp=debug_timestamp,
+                raw_audio_path=raw_debug_path,
             )
         except Exception as exc:
             status_box.empty()
@@ -273,4 +289,3 @@ def render_active_source(selected_source: str | None) -> None:
         f'<div class="active-source-banner">Current source: <strong>{source_label}</strong></div>',
         unsafe_allow_html=True,
     )
-

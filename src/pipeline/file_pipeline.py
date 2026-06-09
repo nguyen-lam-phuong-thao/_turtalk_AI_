@@ -22,6 +22,7 @@ from src.schemas.outputs import (
 )
 from src.tts.piper_chunked_tts import PiperChunkedTTS
 from src.utils.chunking import TextChunker
+from src.utils.audio import get_wave_duration
 from src.utils.latency import LatencyTracker
 
 
@@ -46,6 +47,8 @@ class FilePipeline:
         audio_path: Path,
         scenario_id: str,
         reference_transcript: Optional[str] = None,
+        debug_timestamp: Optional[str] = None,
+        raw_audio_path: Optional[Path] = None,
     ) -> PipelineResult:
         run_id = uuid.uuid4().hex[:12]
         tracker = LatencyTracker()
@@ -53,6 +56,16 @@ class FilePipeline:
         audio_stem = audio_path.stem
         transcript_output = self.settings.paths.transcript_dir / f"{audio_stem}.json"
         llm_output = self.settings.paths.llm_dir / f"{audio_stem}.json"
+        converted_debug_path = (
+            self.settings.paths.debug_audio_dir / f"live_converted_{debug_timestamp}.wav"
+            if debug_timestamp
+            else None
+        )
+        debug_json_path = (
+            self.settings.paths.debug_audio_dir / f"live_asr_{debug_timestamp}.json"
+            if debug_timestamp
+            else None
+        )
         asr_result = None
         llm_result = None
 
@@ -60,10 +73,18 @@ class FilePipeline:
             asr_result = self.asr.transcribe_file(
                 audio_path=audio_path,
                 reference_transcript=reference_transcript,
+                debug_converted_audio_path=converted_debug_path,
             )
             transcript_output.write_text(
                 asr_result.model_dump_json(indent=2),
                 encoding="utf-8",
+            )
+            self._write_live_debug_artifacts(
+                debug_json_path=debug_json_path,
+                raw_audio_path=raw_audio_path,
+                converted_audio_path=converted_debug_path,
+                transcript=asr_result.final_transcript,
+                is_final=True,
             )
 
             text_chunker = TextChunker(max_tokens=self.settings.tts.chunk_tokens)
@@ -125,6 +146,13 @@ class FilePipeline:
             self._record_eval(result)
             return result
         except Exception as exc:
+            self._write_live_debug_artifacts(
+                debug_json_path=debug_json_path,
+                raw_audio_path=raw_audio_path,
+                converted_audio_path=converted_debug_path,
+                transcript=asr_result.final_transcript if asr_result else "",
+                is_final=bool(asr_result),
+            )
             self._record_failure(
                 run_id=run_id,
                 mode="file",
@@ -175,6 +203,34 @@ class FilePipeline:
         self.eval_logger.append(record)
         records = self.eval_logger.read_all()
         write_benchmark_report(self.settings.paths.benchmark_report_path, records)
+
+    def _write_live_debug_artifacts(
+        self,
+        debug_json_path: Optional[Path],
+        raw_audio_path: Optional[Path],
+        converted_audio_path: Optional[Path],
+        transcript: str,
+        is_final: bool,
+    ) -> None:
+        if debug_json_path is None:
+            return
+
+        duration_seconds = None
+        if converted_audio_path is not None and converted_audio_path.exists():
+            duration_seconds = get_wave_duration(converted_audio_path)
+
+        payload = {
+            "raw_audio_path": str(raw_audio_path) if raw_audio_path else None,
+            "converted_audio_path": str(converted_audio_path) if converted_audio_path else None,
+            "transcript": transcript,
+            "is_final": is_final,
+            "duration_seconds": duration_seconds,
+            "created_at": datetime.now(timezone.utc).isoformat(),
+        }
+        debug_json_path.write_text(
+            json.dumps(payload, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
 
     def _record_failure(
         self,

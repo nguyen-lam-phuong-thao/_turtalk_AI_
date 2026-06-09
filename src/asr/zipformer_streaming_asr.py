@@ -24,8 +24,13 @@ class ZipformerStreamingASR(StreamingASR):
         audio_path: Path,
         reference_transcript: Optional[str] = None,
         on_partial: Optional[PartialCallback] = None,
+        debug_converted_audio_path: Optional[Path] = None,
     ) -> ASRResult:
-        samples, _ = read_audio_file(audio_path, self.settings.sample_rate)
+        samples, _ = read_audio_file(
+            audio_path,
+            self.settings.sample_rate,
+            save_converted_to=debug_converted_audio_path,
+        )
         chunks = iter_audio_chunks(samples, self.settings.chunk_size_samples)
         return self.transcribe_audio_chunks(
             chunks=chunks,
@@ -113,7 +118,7 @@ class ZipformerStreamingASR(StreamingASR):
             sample_rate=self.settings.sample_rate,
             feature_dim=self.settings.feature_dim,
             decoding_method=self.settings.decoding_method,
-            provider=self.settings.provider,
+            provider=self.settings.sherpa_provider,
         )
 
     def _drain_stream(self, recognizer, stream) -> None:  # type: ignore[no-untyped-def]

@@ -19,6 +19,7 @@ class StreamingASR(ABC):
         audio_path: Path,
         reference_transcript: Optional[str] = None,
         on_partial: Optional[PartialCallback] = None,
+        debug_converted_audio_path: Optional[Path] = None,
     ) -> ASRResult:
         raise NotImplementedError
 

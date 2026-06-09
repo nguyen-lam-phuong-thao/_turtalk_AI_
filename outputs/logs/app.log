@@ -110,3 +110,109 @@
 2026-06-09 14:46:43,742 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.395s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_004.wav
 2026-06-09 14:46:43,743 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_005.wav | text='or juice?'
 2026-06-09 14:46:44,137 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.394s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_005.wav
+2026-06-09 21:58:03,667 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 21:58:03,768 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_005_chunk_001.wav | text='Do you want coffee,'
+2026-06-09 21:58:04,270 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.502s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_005_chunk_001.wav
+2026-06-09 21:58:04,271 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_005_chunk_002.wav | text='milk tea,'
+2026-06-09 21:58:04,796 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.525s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_005_chunk_002.wav
+2026-06-09 21:58:04,797 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_005_chunk_003.wav | text='or juice?'
+2026-06-09 21:58:05,191 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.394s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_005_chunk_003.wav
+2026-06-09 21:58:05,192 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_005_chunk_004.wav | text='Please tell me the drink.'
+2026-06-09 21:58:05,619 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.427s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_005_chunk_004.wav
+2026-06-09 22:00:22,649 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 22:00:22,894 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_006_chunk_001.wav | text='Great!'
+2026-06-09 22:00:23,306 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.412s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_006_chunk_001.wav
+2026-06-09 22:00:23,308 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_006_chunk_002.wav | text='Do you want your coffee hot or cold?'
+2026-06-09 22:00:23,798 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.490s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_006_chunk_002.wav
+2026-06-09 22:01:20,925 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 22:01:21,185 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_001.wav | text='Do you want a hot drink or a cold d'
+2026-06-09 22:01:21,709 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.524s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_001.wav
+2026-06-09 22:01:21,710 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_002.wav | text='rink?'
+2026-06-09 22:01:22,156 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.445s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_002.wav
+2026-06-09 22:01:22,158 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_003.wav | text='For example,'
+2026-06-09 22:01:22,578 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.420s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_003.wav
+2026-06-09 22:01:22,579 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_004.wav | text='"I want a hot coffee,'
+2026-06-09 22:01:23,141 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.562s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_004.wav
+2026-06-09 22:01:23,142 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_005.wav | text='please.'
+2026-06-09 22:01:23,548 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.406s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_005.wav
+2026-06-09 22:01:23,560 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_006.wav | text='"'
+2026-06-09 22:01:24,030 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.469s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_007_chunk_006.wav
+2026-06-09 22:41:15,294 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main "HTTP/1.1 200 OK"
+2026-06-09 22:41:15,546 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-09 22:41:15,556 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json "HTTP/1.1 200 OK"
+2026-06-09 22:41:15,566 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/model.bin "HTTP/1.1 302 Found"
+2026-06-09 22:41:15,567 | WARNING | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-09 22:41:15,568 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json "HTTP/1.1 200 OK"
+2026-06-09 22:41:15,568 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-09 22:41:15,571 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-06-09 22:41:15,578 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-09 22:41:15,580 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt "HTTP/1.1 200 OK"
+2026-06-09 22:41:15,593 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-09 22:41:15,602 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt "HTTP/1.1 200 OK"
+2026-06-09 22:41:15,856 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/xet-read-token/d1d751a5f8271d482d14ca55d9e2deeebbae577f "HTTP/1.1 200 OK"
+2026-06-09 22:41:35,808 | INFO | faster_whisper | Processing audio with duration 00:03.060
+2026-06-09 22:45:48,770 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main "HTTP/1.1 200 OK"
+2026-06-09 22:45:49,042 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-09 22:45:49,044 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-09 22:45:49,044 | WARNING | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-09 22:45:49,046 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-06-09 22:45:49,051 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-09 22:45:49,054 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json "HTTP/1.1 200 OK"
+2026-06-09 22:45:49,054 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt "HTTP/1.1 200 OK"
+2026-06-09 22:45:49,056 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/model.bin "HTTP/1.1 302 Found"
+2026-06-09 22:45:49,069 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-09 22:45:49,072 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json "HTTP/1.1 200 OK"
+2026-06-09 22:45:49,073 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt "HTTP/1.1 200 OK"
+2026-06-09 22:45:49,341 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/xet-read-token/d1d751a5f8271d482d14ca55d9e2deeebbae577f "HTTP/1.1 200 OK"
+2026-06-09 22:46:09,877 | INFO | faster_whisper | Processing audio with duration 00:03.604
+2026-06-09 22:46:15,463 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 22:46:15,559 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_008_chunk_001.wav | text='Great!'
+2026-06-09 22:46:15,961 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.402s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_008_chunk_001.wav
+2026-06-09 22:46:15,964 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_008_chunk_002.wav | text='Do you want your coffee hot or cold?'
+2026-06-09 22:46:16,378 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.414s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_008_chunk_002.wav
+2026-06-09 22:46:45,419 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main "HTTP/1.1 200 OK"
+2026-06-09 22:46:46,455 | INFO | faster_whisper | Processing audio with duration 00:03.540
+2026-06-09 22:46:50,379 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 22:46:50,526 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_009_chunk_001.wav | text='Do you want a hot or cold drink?'
+2026-06-09 22:46:51,018 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.492s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_009_chunk_001.wav
+2026-06-09 22:46:51,019 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_009_chunk_002.wav | text='For example,'
+2026-06-09 22:46:51,432 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.413s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_009_chunk_002.wav
+2026-06-09 22:46:51,434 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_009_chunk_003.wav | text='"I want a hot coffee.'
+2026-06-09 22:46:51,872 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.438s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_009_chunk_003.wav
+2026-06-09 22:46:51,882 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_009_chunk_004.wav | text='"'
+2026-06-09 22:46:52,234 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.351s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_009_chunk_004.wav
+2026-06-09 22:47:25,526 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main "HTTP/1.1 200 OK"
+2026-06-09 22:47:26,570 | INFO | faster_whisper | Processing audio with duration 00:04.140
+2026-06-09 22:47:30,239 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 22:47:30,325 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_001.wav | text='Great choice!'
+2026-06-09 22:47:30,727 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.402s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_001.wav
+2026-06-09 22:47:30,728 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_002.wav | text='What size do you want?'
+2026-06-09 22:47:31,257 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.529s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_002.wav
+2026-06-09 22:47:31,258 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_003.wav | text='Small,'
+2026-06-09 22:47:31,639 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.381s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_003.wav
+2026-06-09 22:47:31,640 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_004.wav | text='medium,'
+2026-06-09 22:47:32,025 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.385s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_004.wav
+2026-06-09 22:47:32,026 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_005.wav | text='or large?'
+2026-06-09 22:47:32,416 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.390s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_010_chunk_005.wav
+2026-06-09 22:48:37,762 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main "HTTP/1.1 200 OK"
+2026-06-09 22:48:38,787 | INFO | faster_whisper | Processing audio with duration 00:04.140
+2026-06-09 22:48:42,201 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 22:48:42,258 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_001.wav | text='Medium size,'
+2026-06-09 22:48:42,737 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.479s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_001.wav
+2026-06-09 22:48:42,738 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_002.wav | text='good choice!'
+2026-06-09 22:48:43,156 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.418s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_002.wav
+2026-06-09 22:48:43,158 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_003.wav | text='What drink would you like?'
+2026-06-09 22:48:43,594 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.436s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_003.wav
+2026-06-09 22:48:43,595 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_004.wav | text='Coffee,'
+2026-06-09 22:48:44,004 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.408s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_004.wav
+2026-06-09 22:48:44,005 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_005.wav | text='milk tea,'
+2026-06-09 22:48:44,432 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.427s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_005.wav
+2026-06-09 22:48:44,433 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_006.wav | text='or juice?'
+2026-06-09 22:48:44,864 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.431s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_011_chunk_006.wav
+2026-06-09 22:49:14,634 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main "HTTP/1.1 200 OK"
+2026-06-09 22:49:15,584 | INFO | faster_whisper | Processing audio with duration 00:03.780
+2026-06-09 22:49:18,976 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 22:49:19,069 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_012_chunk_001.wav | text='Good choice!'
+2026-06-09 22:49:19,521 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.452s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_012_chunk_001.wav
+2026-06-09 22:49:19,523 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_012_chunk_002.wav | text='Do you want your coffee hot or cold?'
+2026-06-09 22:49:20,011 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.488s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_012_chunk_002.wav

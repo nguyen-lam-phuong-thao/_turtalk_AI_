@@ -3,6 +3,8 @@ from __future__ import annotations
 from pathlib import Path
 
 from config.settings import AppSettings, ensure_output_dirs, load_settings
+from src.asr.base import StreamingASR
+from src.asr.faster_whisper_asr import FasterWhisperASR
 from src.asr.zipformer_streaming_asr import ZipformerStreamingASR
 from src.eval.eval_logger import EvaluationLogger
 from src.llm.streaming_llm_client import StreamingLLMClient
@@ -19,8 +21,15 @@ def build_settings(env_file: Path | None = None) -> AppSettings:
     return settings
 
 
+def build_asr(settings: AppSettings) -> StreamingASR:
+    provider = settings.asr.provider.strip().lower()
+    if provider in {"faster_whisper", "faster-whisper", "whisper"}:
+        return FasterWhisperASR(settings.asr)
+    return ZipformerStreamingASR(settings.asr)
+
+
 def build_file_pipeline(settings: AppSettings) -> FilePipeline:
-    asr = ZipformerStreamingASR(settings.asr)
+    asr = build_asr(settings)
     llm = StreamingLLMClient(settings.llm, settings.paths.prompt_path)
     tts = PiperChunkedTTS(settings.tts)
     eval_logger = EvaluationLogger(settings.paths.eval_log_path)
@@ -28,7 +37,7 @@ def build_file_pipeline(settings: AppSettings) -> FilePipeline:
 
 
 def build_realtime_pipeline(settings: AppSettings) -> RealtimePipeline:
-    asr = ZipformerStreamingASR(settings.asr)
+    asr = build_asr(settings)
     llm = StreamingLLMClient(settings.llm, settings.paths.prompt_path)
     tts = PiperChunkedTTS(settings.tts)
     eval_logger = EvaluationLogger(settings.paths.eval_log_path)

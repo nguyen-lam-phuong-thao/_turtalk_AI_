@@ -38,16 +38,25 @@ def read_wave_file(path: Path, target_sample_rate: int) -> tuple[np.ndarray, int
     return audio.astype(np.float32), sample_rate
 
 
-def read_audio_file(path: Path, target_sample_rate: int) -> tuple[np.ndarray, int]:
+def read_audio_file(
+    path: Path,
+    target_sample_rate: int,
+    save_converted_to: Path | None = None,
+) -> tuple[np.ndarray, int]:
     if path.suffix.lower() == ".wav":
-        return read_wave_file(path, target_sample_rate)
+        audio, sample_rate = read_wave_file(path, target_sample_rate)
+    else:
+        temp_wav_path = convert_audio_to_wav(path)
+        try:
+            audio, sample_rate = read_wave_file(temp_wav_path, target_sample_rate)
+        finally:
+            with contextlib.suppress(FileNotFoundError):
+                temp_wav_path.unlink()
 
-    temp_wav_path = convert_audio_to_wav(path)
-    try:
-        return read_wave_file(temp_wav_path, target_sample_rate)
-    finally:
-        with contextlib.suppress(FileNotFoundError):
-            temp_wav_path.unlink()
+    if save_converted_to is not None:
+        write_wave_file(save_converted_to, audio, target_sample_rate)
+
+    return audio, sample_rate
 
 
 def convert_audio_to_wav(path: Path) -> Path:

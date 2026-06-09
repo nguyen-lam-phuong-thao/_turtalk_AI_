@@ -103,6 +103,7 @@ class PathSettings:
     transcript_dir: Path
     llm_dir: Path
     audio_dir: Path
+    debug_audio_dir: Path
     log_dir: Path
     eval_log_path: Path
     benchmark_report_path: Path
@@ -115,8 +116,12 @@ class ASRSettings:
     tail_padding_ms: int
     num_threads: int
     provider: str
+    sherpa_provider: str
     decoding_method: str
     feature_dim: int
+    whisper_model: str
+    whisper_device: str
+    whisper_compute_type: str
     tokens_path: Path
     encoder_path: Path
     decoder_path: Path
@@ -172,6 +177,7 @@ class AppSettings:
     app_env: str
     log_level: str
     scenario_id: str
+    debug_live_audio: bool
     paths: PathSettings
     asr: ASRSettings
     llm: LLMSettings
@@ -195,20 +201,30 @@ def load_settings(env_file: Optional[Path] = None) -> AppSettings:
         transcript_dir=output_dir / "transcripts",
         llm_dir=output_dir / "llm",
         audio_dir=output_dir / "audio",
+        debug_audio_dir=output_dir / "debug_audio",
         log_dir=output_dir / "logs",
         eval_log_path=output_dir / "logs" / "eval_runs.jsonl",
         benchmark_report_path=output_dir / "benchmark_report.md",
     )
+
+    asr_provider = _get_env("ASR_PROVIDER", "faster_whisper") or "faster_whisper"
+    sherpa_provider = _get_env("ASR_SHERPA_PROVIDER")
+    if sherpa_provider is None:
+        sherpa_provider = asr_provider if asr_provider in {"cpu", "cuda", "coreml"} else "cpu"
 
     asr = ASRSettings(
         sample_rate=_get_int("ASR_SAMPLE_RATE", 16000),
         chunk_size_ms=_get_int("ASR_CHUNK_SIZE_MS", 320),
         tail_padding_ms=_get_int("ASR_TAIL_PADDING_MS", 640),
         num_threads=_get_int("ASR_NUM_THREADS", 2),
-        provider=_get_env("ASR_PROVIDER", "cpu") or "cpu",
+        provider=asr_provider,
+        sherpa_provider=sherpa_provider,
         decoding_method=_get_env("ASR_DECODING_METHOD", "greedy_search")
         or "greedy_search",
         feature_dim=_get_int("ASR_FEATURE_DIM", 80),
+        whisper_model=_get_env("ASR_WHISPER_MODEL", "small.en") or "small.en",
+        whisper_device=_get_env("ASR_WHISPER_DEVICE", "cpu") or "cpu",
+        whisper_compute_type=_get_env("ASR_WHISPER_COMPUTE_TYPE", "int8") or "int8",
         tokens_path=_resolve_path(_get_env("ASR_TOKENS_PATH"), BASE_DIR / "models" / "tokens.txt"),
         encoder_path=_resolve_path(_get_env("ASR_ENCODER_PATH"), BASE_DIR / "models" / "encoder.onnx"),
         decoder_path=_resolve_path(_get_env("ASR_DECODER_PATH"), BASE_DIR / "models" / "decoder.onnx"),
@@ -259,6 +275,7 @@ def load_settings(env_file: Optional[Path] = None) -> AppSettings:
         app_env=_get_env("APP_ENV", "development") or "development",
         log_level=_get_env("LOG_LEVEL", "INFO") or "INFO",
         scenario_id=_get_env("SCENARIO_ID", "coffee_shop_drink") or "coffee_shop_drink",
+        debug_live_audio=_get_bool("DEBUG_LIVE_AUDIO", True),
         paths=paths,
         asr=asr,
         llm=llm,
@@ -273,6 +290,7 @@ def ensure_output_dirs(settings: AppSettings) -> None:
         settings.paths.transcript_dir,
         settings.paths.llm_dir,
         settings.paths.audio_dir,
+        settings.paths.debug_audio_dir,
         settings.paths.log_dir,
     ):
         path.mkdir(parents=True, exist_ok=True)
