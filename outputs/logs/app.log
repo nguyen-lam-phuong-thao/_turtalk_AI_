@@ -55,3 +55,58 @@
 2026-06-08 22:34:17,747 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.403s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_001.wav
 2026-06-08 22:34:17,768 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_002.wav | text='Do you want your coffee hot or cold?'
 2026-06-08 22:34:18,183 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.415s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_002.wav
+2026-06-09 11:12:08,432 | INFO | openai._base_client | Retrying request to /chat/completions in 0.427796 seconds
+2026-06-09 11:12:11,982 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 11:12:12,085 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_001.wav | text='Do you want coffee,'
+2026-06-09 11:12:12,689 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.604s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_001.wav
+2026-06-09 11:12:12,691 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_002.wav | text='milk tea,'
+2026-06-09 11:12:13,129 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.438s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_002.wav
+2026-06-09 11:12:13,130 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_003.wav | text='or juice?'
+2026-06-09 11:12:13,517 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.387s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_003.wav
+2026-06-09 11:13:45,560 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 11:13:45,771 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_001.wav | text='Do you want coffee,'
+2026-06-09 11:13:46,214 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.442s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_001.wav
+2026-06-09 11:13:46,215 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_002.wav | text='milk tea,'
+2026-06-09 11:13:46,614 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.399s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_002.wav
+2026-06-09 11:13:46,615 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_003.wav | text='or juice?'
+2026-06-09 11:13:46,994 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.379s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_003.wav
+2026-06-09 14:15:44,199 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 14:15:44,278 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_001.wav | text='Sure!'
+2026-06-09 14:15:44,734 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.456s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_001.wav
+2026-06-09 14:15:44,737 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_002.wav | text='Do you want your coffee hot or cold?'
+2026-06-09 14:15:45,170 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.434s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_001_chunk_002.wav
+2026-06-09 14:17:26,176 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 14:17:26,180 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_001.wav | text='Hello!'
+2026-06-09 14:17:26,563 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.383s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_001.wav
+2026-06-09 14:17:26,565 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_002.wav | text='Would you like to order a drink?'
+2026-06-09 14:17:27,003 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.437s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_002.wav
+2026-06-09 14:17:27,005 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_003.wav | text='You can say,'
+2026-06-09 14:17:27,412 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.407s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_003.wav
+2026-06-09 14:17:27,414 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_004.wav | text='"I want a coffee" or "I want'
+2026-06-09 14:17:27,853 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.439s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_004.wav
+2026-06-09 14:17:27,854 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_005.wav | text='milk tea.'
+2026-06-09 14:17:28,256 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.402s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_005.wav
+2026-06-09 14:17:28,268 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_006.wav | text='"'
+2026-06-09 14:17:28,629 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.360s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_002_chunk_006.wav
+2026-06-09 14:45:13,294 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 14:45:13,448 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_001.wav | text='I think you want to order a drink.'
+2026-06-09 14:45:13,923 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.475s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_001.wav
+2026-06-09 14:45:13,925 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_002.wav | text='What drink do you want?'
+2026-06-09 14:45:14,420 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.495s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_002.wav
+2026-06-09 14:45:14,421 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_003.wav | text='Coffee,'
+2026-06-09 14:45:14,792 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.371s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_003.wav
+2026-06-09 14:45:14,793 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_004.wav | text='milk tea,'
+2026-06-09 14:45:15,164 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.371s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_004.wav
+2026-06-09 14:45:15,165 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_005.wav | text='or juice?'
+2026-06-09 14:45:15,556 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.390s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_003_chunk_005.wav
+2026-06-09 14:46:42,108 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-09 14:46:42,110 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_001.wav | text='Hello!'
+2026-06-09 14:46:42,501 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.391s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_001.wav
+2026-06-09 14:46:42,503 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_002.wav | text='What drink would you like to order?'
+2026-06-09 14:46:42,950 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.447s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_002.wav
+2026-06-09 14:46:42,951 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_003.wav | text='Coffee,'
+2026-06-09 14:46:43,347 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.396s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_003.wav
+2026-06-09 14:46:43,348 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_004.wav | text='milk tea,'
+2026-06-09 14:46:43,742 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.395s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_004.wav
+2026-06-09 14:46:43,743 | INFO | PiperChunkedTTS | Starting Piper chunk synthesis -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_005.wav | text='or juice?'
+2026-06-09 14:46:44,137 | INFO | PiperChunkedTTS | Synthesized TTS chunk in 0.394s -> D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\audio\reply_004_chunk_005.wav
