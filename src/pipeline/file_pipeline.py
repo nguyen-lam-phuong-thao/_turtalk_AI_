@@ -49,6 +49,7 @@ class FilePipeline:
         reference_transcript: Optional[str] = None,
         debug_timestamp: Optional[str] = None,
         raw_audio_path: Optional[Path] = None,
+        conversation_history: Optional[list[dict[str, str]]] = None,
     ) -> PipelineResult:
         run_id = uuid.uuid4().hex[:12]
         tracker = LatencyTracker()
@@ -94,6 +95,7 @@ class FilePipeline:
             for event in self.llm.stream_coaching_reply(
                 transcript=asr_result.final_transcript,
                 scenario=scenario,
+                conversation_history=conversation_history,
             ):
                 if event.is_final:
                     llm_result = event.result

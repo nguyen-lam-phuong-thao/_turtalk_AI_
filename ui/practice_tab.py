@@ -154,6 +154,7 @@ def run_pipeline(  # type: ignore[no-untyped-def]
                 reference_transcript=reference_transcript or None,
                 debug_timestamp=debug_timestamp,
                 raw_audio_path=raw_debug_path,
+                conversation_history=st.session_state.get("conversation_turns", []),
             )
         except Exception as exc:
             status_box.empty()

@@ -100,6 +100,7 @@ class StreamingLLMClient(StreamingLLM):
         self,
         transcript: str,
         scenario: ScenarioDefinition,
+        conversation_history: list[dict[str, str]] | None = None,
     ) -> Iterator[LLMStreamChunk]:
         tracker = LatencyTracker()
         raw_parts: list[str] = []
@@ -107,7 +108,11 @@ class StreamingLLMClient(StreamingLLM):
 
         stream = self.client.chat.completions.create(
             model=self.settings.model,
-            messages=self._build_messages(transcript=transcript, scenario=scenario),
+            messages=self._build_messages(
+                transcript=transcript,
+                scenario=scenario,
+                conversation_history=conversation_history,
+            ),
             temperature=self.settings.temperature,
             max_tokens=self.settings.max_tokens,
             stream=True,
@@ -139,6 +144,7 @@ class StreamingLLMClient(StreamingLLM):
         self,
         transcript: str,
         scenario: ScenarioDefinition,
+        conversation_history: list[dict[str, str]] | None = None,
     ) -> list[dict[str, str]]:
         prompt_template = self.prompt_path.read_text(encoding="utf-8")
         system_prompt = (
@@ -149,15 +155,41 @@ class StreamingLLMClient(StreamingLLM):
             .replace("{{scenario_guidance}}", scenario.guidance)
         )
 
-        user_prompt = (
-            "Student transcript:\n"
-            f"{transcript.strip() or '[empty transcript]'}\n\n"
-            "Return the required format now."
+        messages: list[dict[str, str]] = [{"role": "system", "content": system_prompt}]
+        messages.extend(self._build_history_messages(conversation_history))
+        messages.append(
+            {
+                "role": "user",
+                "content": (
+                    "Student transcript:\n"
+                    f"{transcript.strip() or '[empty transcript]'}\n\n"
+                    "Return the required format now."
+                ),
+            }
         )
-        return [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_prompt},
-        ]
+        return messages
+
+    @staticmethod
+    def _build_history_messages(
+        conversation_history: list[dict[str, str]] | None,
+        limit: int = 8,
+    ) -> list[dict[str, str]]:
+        if not conversation_history:
+            return []
+
+        normalized: list[dict[str, str]] = []
+        for turn in conversation_history:
+            role = str(turn.get("role", "")).strip().lower()
+            if role not in {"user", "assistant"}:
+                continue
+
+            text = str(turn.get("text", "")).strip()
+            if not text:
+                continue
+
+            normalized.append({"role": role, "content": text})
+
+        return normalized[-limit:]
 
     def _build_result(
         self,

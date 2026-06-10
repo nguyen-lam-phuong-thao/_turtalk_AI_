@@ -21,5 +21,6 @@ class StreamingLLM(ABC):
         self,
         transcript: str,
         scenario: ScenarioDefinition,
+        conversation_history: list[dict[str, str]] | None = None,
     ) -> Iterator[LLMStreamChunk]:
         raise NotImplementedError

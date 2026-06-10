@@ -1,22 +1,22 @@
 # Benchmark Report
 
 ## Summary
-- Total runs: 26
-- Successful runs: 16
-- Success rate: 61.54%
-- Avg total latency: 9.210s
-- Avg ASR latency: 0.990s
-- Avg LLM first token: 2.516s
-- Avg LLM full response: 4.845s
-- Avg TTS latency: 2.259s
+- Total runs: 29
+- Successful runs: 19
+- Success rate: 65.52%
+- Avg total latency: 9.379s
+- Avg ASR latency: 1.463s
+- Avg LLM first token: 2.389s
+- Avg LLM full response: 4.626s
+- Avg TTS latency: 2.105s
 
 ## Latest Run
-- Run ID: f6334ec03548
-- Timestamp: 2026-06-09T15:49:20.023693+00:00
+- Run ID: 411ff17856dc
+- Timestamp: 2026-06-10T00:30:26.241063+00:00
 - Mode: file
 - Scenario: coffee_shop_drink
-- Audio input: D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\uploads\2026-06-09T15-49_audio_bbdfed16.wav
-- ASR transcript: Uh, coffee, please.
-- LLM reply: Good choice! Do you want your coffee hot or cold?
-- TTS chunks: 2
+- Audio input: D:\thao\d\Turktalk\turtalk_ai_realtime_demo\outputs\uploads\2026-06-10T00-30_audio_060f7523.wav
+- ASR transcript: Small
+- LLM reply: Small hot coffee, good! Do you want sugar in your coffee?
+- TTS chunks: 1
 - Status: success

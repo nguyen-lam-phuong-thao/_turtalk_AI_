@@ -110,6 +110,7 @@ class RealtimePipeline:
             for event in self.llm.stream_coaching_reply(
                 transcript=asr_result.final_transcript,
                 scenario=scenario,
+                conversation_history=None,
             ):
                 if event.is_final:
                     llm_result = event.result
