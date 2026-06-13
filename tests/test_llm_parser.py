@@ -58,7 +58,14 @@ def test_build_messages_includes_recent_conversation_history(tmp_path: Path) -> 
     ]
     assert messages[-1] == {
         "role": "user",
-        "content": "Student transcript:\nMedium, please.\n\nReturn the required format now.",
+        "content": (
+            "Student transcript:\n"
+            "Medium, please.\n\n"
+            'Turn rule: This is speaking turn 2 of 2. Reply briefly, end the demo politely, '
+            'do not ask another question, set should_continue to false, and set next_step to '
+            '"Practice complete. Reset the demo to start again."\n\n'
+            "Return the required format now."
+        ),
     }
 
 
@@ -86,3 +93,39 @@ def test_build_messages_limits_history_to_recent_turns(tmp_path: Path) -> None:
     assert len(history_messages) == 8
     assert history_messages[0]["content"] == "user-4"
     assert history_messages[-1]["content"] == "assistant-11"
+
+
+def test_build_messages_marks_first_turn_as_continue(tmp_path: Path) -> None:
+    prompt_path = tmp_path / "prompt.md"
+    prompt_path.write_text("Scenario: {{scenario_title}}", encoding="utf-8")
+
+    client = object.__new__(StreamingLLMClient)
+    client.prompt_path = prompt_path
+
+    messages = client._build_messages(
+        transcript="I would like tea.",
+        scenario=SCENARIOS["coffee_shop_drink"],
+        conversation_history=None,
+    )
+
+    assert messages[-1]["content"] == (
+        "Student transcript:\n"
+        "I would like tea.\n\n"
+        "Turn rule: This is speaking turn 1 of 2. Ask one short follow-up question, "
+        "set should_continue to true, and use next_step for that follow-up.\n\n"
+        "Return the required format now."
+    )
+
+
+def test_parse_structured_output_fallback_ends_final_turn() -> None:
+    client = object.__new__(StreamingLLMClient)
+
+    structured_output, json_valid = client._parse_structured_output(
+        "REPLY: Nice choice.",
+        current_turn_number=2,
+    )
+
+    assert json_valid is False
+    assert structured_output.ai_reply == "Nice choice."
+    assert structured_output.should_continue is False
+    assert structured_output.next_step == "Practice complete. Reset the demo to start again."

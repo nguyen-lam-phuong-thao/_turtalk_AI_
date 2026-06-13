@@ -10,7 +10,35 @@ from src.schemas.outputs import PipelineResult
 def ensure_ui_state() -> None:
     st.session_state.setdefault("active_audio_source", None)
     st.session_state.setdefault("conversation_turns", [])
+    st.session_state.setdefault("last_result", None)
     st.session_state.setdefault("last_conversation_run_id", None)
+    st.session_state.setdefault("selected_scenario_id", None)
+
+
+def clear_audio_inputs() -> None:
+    st.session_state.pop("recorded_audio", None)
+    st.session_state.pop("uploaded_audio", None)
+
+
+def reset_demo_state(*, clear_audio: bool = True) -> None:
+    st.session_state["conversation_turns"] = []
+    st.session_state["last_result"] = None
+    st.session_state["last_conversation_run_id"] = None
+    st.session_state["active_audio_source"] = None
+    if clear_audio:
+        clear_audio_inputs()
+
+
+def sync_scenario_state(scenario_id: str) -> None:
+    selected_scenario_id = st.session_state.get("selected_scenario_id")
+    if selected_scenario_id is None:
+        st.session_state["selected_scenario_id"] = scenario_id
+        return
+    if selected_scenario_id == scenario_id:
+        return
+
+    reset_demo_state()
+    st.session_state["selected_scenario_id"] = scenario_id
 
 
 def set_active_audio_source(source: str) -> None:
@@ -72,4 +100,3 @@ def sync_conversation_from_result(result: PipelineResult | None) -> None:
         ]
     )
     st.session_state["last_conversation_run_id"] = result.run_id
-

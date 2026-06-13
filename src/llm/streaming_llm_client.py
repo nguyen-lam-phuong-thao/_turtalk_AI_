@@ -83,6 +83,8 @@ class _ReplyJsonStreamParser:
 
 
 class StreamingLLMClient(StreamingLLM):
+    MAX_DEMO_TURNS = 2
+
     def __init__(self, settings: LLMSettings, prompt_path: Path) -> None:
         self.settings = settings
         self.prompt_path = prompt_path
@@ -105,6 +107,7 @@ class StreamingLLMClient(StreamingLLM):
         tracker = LatencyTracker()
         raw_parts: list[str] = []
         parser = _ReplyJsonStreamParser(json_delimiter=self.settings.json_delimiter)
+        current_turn_number = self._get_turn_number(conversation_history)
 
         stream = self.client.chat.completions.create(
             model=self.settings.model,
@@ -112,6 +115,7 @@ class StreamingLLMClient(StreamingLLM):
                 transcript=transcript,
                 scenario=scenario,
                 conversation_history=conversation_history,
+                current_turn_number=current_turn_number,
             ),
             temperature=self.settings.temperature,
             max_tokens=self.settings.max_tokens,
@@ -137,6 +141,7 @@ class StreamingLLMClient(StreamingLLM):
             raw_output=raw_output,
             first_token_sec=tracker.first_event_elapsed(),
             full_response_sec=tracker.elapsed(),
+            current_turn_number=current_turn_number,
         )
         yield LLMStreamChunk(is_final=True, result=result)
 
@@ -145,6 +150,7 @@ class StreamingLLMClient(StreamingLLM):
         transcript: str,
         scenario: ScenarioDefinition,
         conversation_history: list[dict[str, str]] | None = None,
+        current_turn_number: int | None = None,
     ) -> list[dict[str, str]]:
         prompt_template = self.prompt_path.read_text(encoding="utf-8")
         system_prompt = (
@@ -156,13 +162,25 @@ class StreamingLLMClient(StreamingLLM):
         )
 
         messages: list[dict[str, str]] = [{"role": "system", "content": system_prompt}]
-        messages.extend(self._build_history_messages(conversation_history))
+        history_messages = self._build_history_messages(conversation_history)
+        messages.extend(history_messages)
+        turn_number = current_turn_number or self._get_turn_number(conversation_history)
+        is_final_turn = turn_number >= self.MAX_DEMO_TURNS
+        turn_rule = (
+            f"This is speaking turn {turn_number} of {self.MAX_DEMO_TURNS}. "
+            "Reply briefly, end the demo politely, do not ask another question, "
+            'set should_continue to false, and set next_step to "Practice complete. Reset the demo to start again."'
+            if is_final_turn
+            else f"This is speaking turn {turn_number} of {self.MAX_DEMO_TURNS}. "
+            "Ask one short follow-up question, set should_continue to true, and use next_step for that follow-up."
+        )
         messages.append(
             {
                 "role": "user",
                 "content": (
                     "Student transcript:\n"
                     f"{transcript.strip() or '[empty transcript]'}\n\n"
+                    f"Turn rule: {turn_rule}\n\n"
                     "Return the required format now."
                 ),
             }
@@ -197,8 +215,12 @@ class StreamingLLMClient(StreamingLLM):
         raw_output: str,
         first_token_sec: float,
         full_response_sec: float,
+        current_turn_number: int,
     ) -> LLMResult:
-        structured_output, json_valid = self._parse_structured_output(raw_output)
+        structured_output, json_valid = self._parse_structured_output(
+            raw_output,
+            current_turn_number=current_turn_number,
+        )
         return LLMResult(
             provider=self.settings.provider,
             model=self.settings.model,
@@ -213,17 +235,25 @@ class StreamingLLMClient(StreamingLLM):
     def _parse_structured_output(
         self,
         raw_output: str,
+        current_turn_number: int,
     ) -> tuple[LLMStructuredOutput, bool]:
         reply_match = re.search(r"REPLY:\s*(.*?)\s*JSON:", raw_output, re.DOTALL)
         json_match = re.search(r"JSON:\s*(\{.*\})\s*$", raw_output, re.DOTALL)
 
         fallback_reply = reply_match.group(1).strip() if reply_match else raw_output.strip()
+        if not reply_match and fallback_reply.upper().startswith("REPLY:"):
+            fallback_reply = fallback_reply.split(":", 1)[1].strip() or fallback_reply
+        is_final_turn = current_turn_number >= self.MAX_DEMO_TURNS
         fallback = LLMStructuredOutput(
             ai_reply=fallback_reply or "Could you try ordering your drink again?",
             detected_entities=[],
-            should_continue=True,
+            should_continue=not is_final_turn,
             feedback="Keep your answer short and related to the drink order.",
-            next_step="Say the drink you want, for example: I would like a cold milk tea.",
+            next_step=(
+                "Practice complete. Reset the demo to start again."
+                if is_final_turn
+                else "Say the drink you want, for example: I would like a cold milk tea."
+            ),
         )
 
         if not json_match:
@@ -236,3 +266,12 @@ class StreamingLLMClient(StreamingLLM):
             return structured, True
         except (json.JSONDecodeError, ValidationError):
             return fallback, False
+
+    @classmethod
+    def _get_turn_number(
+        cls,
+        conversation_history: list[dict[str, str]] | None,
+    ) -> int:
+        history_messages = cls._build_history_messages(conversation_history)
+        completed_turns = len(history_messages) // 2
+        return min(completed_turns + 1, cls.MAX_DEMO_TURNS)
